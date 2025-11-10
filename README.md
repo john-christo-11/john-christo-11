@@ -1,12 +1,24 @@
 # 💫 About Me:
-👋 Hello, I’m J John Christopher!<br>🚀 Passionate Full Stack Developer | 💻 React | ☕ Java | 🛢️ SQL | 🎨 Tailwind CSS<br>🎯 I love building clean, scalable, and interactive web applications with great user experiences.<br>📚 Constant learner, exploring new technologies and creative UI/UX solutions.<br>📍 Based in Hosur, Tamil Nadu
-
+👋 Hi, I’m J John Christopher!  
+🚀 Passionate **iOS Developer** | 📱 Swift | 🧩 SwiftUI | 🧠 Core Data | ☁️ Firebase  
+🎯 I love building **clean, user-friendly, and scalable iOS applications** that blend great UI and performance.  
+📚 Constant learner exploring the latest in **Apple frameworks, UI/UX, and mobile architecture patterns (MVVM, MVC)**.  
+📍 Based in Hosur, Tamil Nadu  
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/john-376003293) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:johnchristopher07849@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/john-376003293) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:johnchristopher07849@gmail.com)  
 
 # 💻 Tech Stack:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=flat&logo=mui&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=flat&logo=WordPress&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white)
+![Swift](https://img.shields.io/badge/swift-F54A2A.svg?style=flat&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0A84FF.svg?style=flat&logo=swift&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-1575F9.svg?style=flat&logo=xcode&logoColor=white)
+![UIKit](https://img.shields.io/badge/UIKit-2396F3.svg?style=flat&logo=apple&logoColor=white)
+![CoreData](https://img.shields.io/badge/CoreData-3C3C3D.svg?style=flat)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28.svg?style=flat&logo=firebase&logoColor=black)
+![REST API](https://img.shields.io/badge/REST%20API-02569B.svg?style=flat&logo=postman&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717.svg?style=flat&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E.svg?style=flat&logo=figma&logoColor=white)
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=john-christo-11&theme=vue-dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=john-christo-11&theme=vue-dark&hide_border=true)<br/>
